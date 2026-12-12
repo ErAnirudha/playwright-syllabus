@@ -451,9 +451,7 @@ npx playwright test
 # 5. Open HTML test report
 npx playwright show-report
 
-```
 
-```
 
 <ElicitationsGroup message="Would you like to build out any part of this repository next?">
   <Elicitation label="Generate the matching folder structure and sample files" query="Generate a complete folder structure and boilerplate code files (playwright.config.ts, BasePage.ts, custom fixture, and sample UI + API test) matching this Playwright README syllabus."/>
@@ -461,4 +459,4 @@ npx playwright show-report
   <Elicitation label="Add a Java Playwright syllabus section to this README" query="Update this GitHub README syllabus to include Java-specific Playwright setup, Maven dependencies, JUnit/TestNG integration, and JDBC database testing details."/>
 </ElicitationsGroup>
 
-```
+
